@@ -1,0 +1,16 @@
+{
+  "name": "quantum-safe-crypto",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), Hybrid P-384+ML-KEM, and AES-256-GCM cryptography library",
+  "type": "module",
+  "main": "./quantum_safe_crypto.mjs",
+  "exports": {
+    ".": "./quantum_safe_crypto.mjs"
+  },
+  "engines": {
+    "node": ">=24.7.0"
+  },
+  "scripts": {
+    "test": "node test_quantum_safe_crypto.mjs"
+  }
+}

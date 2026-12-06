@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>QuantumSafe.Crypto</RootNamespace>
+    <AssemblyName>QuantumSafeCrypto</AssemblyName>
+    <!-- SYSLIB5006 covers .NET 10 SPKI/PKCS#8 PEM helpers on MLKem/MLDsa -->
+    <NoWarn>$(NoWarn);SYSLIB5006</NoWarn>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Tests\**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>

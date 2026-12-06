@@ -1,0 +1,12 @@
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.AssemblyInfoInputs.cache
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.AssemblyInfo.cs
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.csproj.CoreCompileInputs.cache
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.sourcelink.json
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\bin\Release\net10.0\QuantumSafeCrypto.deps.json
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\bin\Release\net10.0\QuantumSafeCrypto.dll
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\bin\Release\net10.0\QuantumSafeCrypto.pdb
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.dll
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\refint\QuantumSafeCrypto.dll
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\QuantumSafeCrypto.pdb
+C:\Users\zaksk\Documents\GitHub\ResumeSite\quantum_safe_crypto\csharp\obj\Release\net10.0\ref\QuantumSafeCrypto.dll
